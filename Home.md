@@ -76,7 +76,7 @@ Vultr 作为后起新秀 在全球拼命的建数据中心， 而且都是用最
 
 Dreamhost 也是美国老牌主机空间服务提供商主打”无限”， 包括硬盘和带宽流量
 
-[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1580935727/tt-Github/VPS/004_rbzapn.png">](https://cutt.ly/2rtAMN2)	
+[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1580935728/tt-Github/VPS/003_x54box.png">](https://cutt.ly/2rtAMN2)	
 
 数据中心都位于美国境内主要位于美国加利福利亚的洛杉矶数据中心.
 尽可能选择美国西岸的服务器，ping值不会太高。
