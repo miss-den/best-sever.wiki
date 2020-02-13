@@ -133,6 +133,8 @@ VPS 低配支持 2TB月流量，每月也是5刀。
 
 如果有什么问题后台ticket客服处理时间也是很快
 
+另外A2家分 Cloud VPS (KVM) 和 普通的 unmanaged VPS (OpenVZ).<br/>
+所以加速的方式各不同KVM可以用BBR, 但是OpenVZ 需要用 KCPTUN
 
 硬件配置:  1xCPU, 512MB内存， SSD硬盘20GB,  2TB/月 流量， 配1个IP,  5刀每月<br/>
 线路稳定:  非常稳定<br/>
