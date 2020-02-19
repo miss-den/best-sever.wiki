@@ -72,28 +72,9 @@ Vultr 作为后起新秀 在全球拼命的建数据中心， 而且都是用最
 
 <br/><br/>
 
-# No. 3 Dreamhost VPS
-
-Dreamhost 也是美国老牌主机空间服务提供商主打”无限”， 包括硬盘和带宽流量
-
-[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1580935728/tt-Github/VPS/003_x54box.png">](https://cutt.ly/2rtAMN2)	
-
-数据中心都位于美国境内主要位于美国加利福利亚的洛杉矶数据中心.
-尽可能选择美国西岸的服务器，ping值不会太高。
-
-他们家很大的优势就是VPS流量没限制， 建站也没有数量限制。 但是价格略高些。 
-
-* 硬件配置:  1xCPU, 1GB内存， SSD硬盘30GB,  不限流量，配1个IP,  15刀每月<br/>
-* 线路稳定:  稳定<br/>
-* 数据中心：加利福利亚,  维吉尼亚州, 尔湾<br/>
-* 支付方式：信用卡、PayPal<br/>
-* 整体评价:  ★★★☆☆<br/>
-* 官网： [www.dreamhost.com](https://mbsy.co/CPqZL)
-
-<br/><br/>
 
 
-# No.2  Hostwinds VPS
+# No.3  Hostwinds VPS
 
 整体评价中等的VPS
 
@@ -108,7 +89,7 @@ Dreamhost 也是美国老牌主机空间服务提供商主打”无限”， 包
 我用的是中国联通测速，后面会有个速度的测评 。
 
 硬件配置:  1xCPU, 1GB内存， SSD硬盘30GB,  1TB/月 流量， 配1个IP, 可免费更换IP,  4.49刀每月<br/>
-线路稳定:  挺稳定<br/>
+线路稳定:  稳定。 最近反馈IP 经常被屏蔽，具体原因见最后。<br/>
 数据中心： 西雅图(推荐)、达拉斯、阿姆斯特丹<br/>
 支付方式：信用卡、PayPal, 支付宝<br/>
 整体评价:  ★★★★☆<br/>
@@ -116,45 +97,71 @@ Dreamhost 也是美国老牌主机空间服务提供商主打”无限”， 包
 
 <br/><br/>
 
-# No.1  A2 Hosting VPS
+# No.2  Hostinger 
 
-A2 也是最近在测的一个VPS, 虽然国内名气不大，但是国外网友是非常认可的。<br/>
-用一句话来形容就是shut up just take my money !
+评价颇高的适合新人的主机
 
-[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1580935726/tt-Github/VPS/001_z10lrd.png">](https://cutt.ly/EryoP92)	
+[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1582150481/tt-Github/VPS/008_dmvyba.png">](https://cutt.ly/UrMYISl)	
 
-[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1580935727/tt-Github/VPS/001-x_xrkkud.png">](https://cutt.ly/EryoP92)	
 
-几家国外评测机构都是给的高分。  服务器主要在美国亚利桑那和新加坡都有点. 
-VPS 低配支持 2TB月流量，每月也是5刀。 
+欧洲老牌主机全球有超过三千万用户。  主打便宜的共享主机为主， 同时也提供云VPS。
+纯SSD，1Gbps带宽, 也是1TB流量，可惜价格略贵。  不过对中文支持到是蛮到位的。
 
-不支持支付宝而且租VPS 的时候还得捆绑个域名， 有点不方便. <br/>
-但是好处就是服务器没那么拥挤速度快啊! 
+数据中心比较多但主要集中在欧洲和美国.
 
-如果有什么问题后台ticket客服处理时间也是很快
+OpenVZ 虚拟，加速的方式KVM可以用BBR, 但是OpenVZ 需要用 KCPTUN
 
-另外A2家分 Cloud VPS (KVM) 和 普通的 unmanaged VPS (OpenVZ).<br/>
-所以加速的方式各不同KVM可以用BBR, 但是OpenVZ 需要用 KCPTUN
 
-硬件配置:  1xCPU, 512MB内存， SSD硬盘20GB,  2TB/月 流量， 配1个IP,  5刀每月<br/>
-线路稳定:  非常稳定<br/>
-数据中心： 密西根州，  亚利桑那 (推荐)， 阿姆斯特丹， 新加坡(推荐),  <br/>
-支付方式：信用卡、银联,  paypal<br/>
+
+硬件配置:  1xCPU, 1GB内存， SSD硬盘20GB,  1TB/月 流量， 配1个IP,  9.95刀每月<br/>
+线路稳定:  稳定<br/>
+数据中心： 美国，英国， 荷兰，巴西， 印度尼西亚， 新加坡<br/>
+支付方式：信用卡、PayPal, 银联， 支付宝,  微信支付<br/>
 整体评价:  ★★★★☆<br/>
-官网： [www.a2hosting.com](https://cutt.ly/EryoP92)
+官网： [www.hostinger.com](https://cutt.ly/UrMYISl)
 
 <br/><br/>
 
+
+# No.1  kamatera 
+
+美国小众云服务， 主打云VPS 和 用户满意度
+
+[<img src="https://res.cloudinary.com/drvlvxidz/image/upload/v1582150655/tt-Github/VPS/009_mndx90.png">](https://cutt.ly/drNtSgo)	
+
+比Hostinger还久些的美国公司，但是特别低调。以用户的满意度为第一，所以提供别人没有的30天免费试用。
+国外的一些测评还是评价非常高的，但是非常小众，用的人也不多。 但是服务器布局北美西部 和 香港的点速度都还不错。
+
+而且流量每月有5TB, 可以按月计算，也可以按小时计算。  
+
+有利就有弊，像谷歌云一样，注册时候只接受信用卡。而且有时候自动不通过还要求人工认证， 劝退不少没有信用卡的网友。
+
+硬件配置:  1xCPU, 1GB内存， SSD硬盘20GB,  5TB/月 流量， 配1个IP,  4刀每月<br/>
+线路稳定:  稳定<br/>
+数据中心： 纽约， 加利福尼亚(推荐)， 多伦多， 阿姆斯特丹， 法兰克福， 伦敦， 以色列， 香港(推荐)<br/>
+支付方式：信用卡<br/>
+整体评价:  ★★★★☆<br/>
+官网： [www.kamatera.com](https://cutt.ly/drNtSgo)
+
+<br/><br/>
+
+
+
+
+
+
+
 # 测评总结
 
-![VPS reviews](https://res.cloudinary.com/drvlvxidz/image/upload/v1580935725/tt-Github/VPS/000_sjnqc2.png)
+![VPS reviews](https://res.cloudinary.com/drvlvxidz/image/upload/v1582150761/tt-Github/VPS/010_yx46mz.jpg)
 
 作为几个主要的VPS, 从几个方面来测评的话 ...<br/>
-Hostwinds虽然速度不是特别快吧，但是毕竟没有搬瓦工怎么出名所以目前也是首选。<br/>
-但是现在支持支付宝后，估计服务器也抵挡不了热情太久。
 
-Dreamhost 速度和稳定性比较平衡，最大的好处就是没有流量限制
+Hostwinds, Hostinger 速度不是特别快，但是没有搬瓦工怎么有名。<br/>
+但是现在支持支付宝后，估计服务器也抵挡不了热情太久 也容易中枪。<br/>
+但这里有个误区，不是服务器不给力， 是自家IP 被屏蔽了。 主要原因是时候要换新协议了，或者套个CDN来救被屏的IP
+
 	
-A2虽然国外比较有名，国内真的是没什么人用。 和Dreamhost一样也不支持支付宝一类的，对于不想挤服务器的还是蛮推荐的。
+Kamatera用信用卡不方便但是确实是干货， 大家手下留情好的服务器真的是约来越少了 ~~
 
-国外VPS 其实比国内便宜很多而且选择也多，希望大家能多分享，多点赞哦 !!  
+好了希望大家能多分享，多点赞哦 !!  
